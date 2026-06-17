@@ -1,0 +1,12 @@
+.sim_work/
+*.cf
+*.o
+work-obj*.cf
+*.vcd
+*.ghw
+.Xil/
+*.jou
+*.log
+*.str
+vivado*.jou
+vivado*.log
